@@ -1,0 +1,6 @@
+{
+  "name": "Python Agent Scaffold",
+  "description": "An interactive, production-grade visualizer and playground for a Python agent scaffold with perception, planning, memory, sandbox execution, supervisor controls, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
